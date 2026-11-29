@@ -1,0 +1,6 @@
+{
+  "name": "RobotX_Vision",
+  "version": "0.2.0",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}

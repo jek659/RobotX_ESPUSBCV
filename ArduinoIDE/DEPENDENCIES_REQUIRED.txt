@@ -1,0 +1,1 @@
+SOURCE TEMPLATE: ESP32_USB_STREAM and JPEGDEC are not included yet. Use the repository-level BUILD_RELEASES.bat to create the complete archives, or copy both real libraries from the working project into libraries/ (Arduino IDE) or lib/ (PlatformIO).

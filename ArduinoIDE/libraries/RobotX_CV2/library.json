@@ -1,0 +1,7 @@
+{
+  "name": "RobotX_CV2",
+  "version": "0.2.0",
+  "description": "GRAY8, ArUco and color detection library for ESP32-S3 with PSRAM",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}
